@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Form</title>
+</head>
+
+<body>
+    <fieldset>
+        <legend>
+            <h2>Form Biodata Peserta</h2>
+        </legend>
+        <form>
+            <table>
+                <p>
+                    <label>Nama :</label>
+                    <input type="text" maxlength="16"><br>
+                </p>
+                <p><label>Jenis Kelamin :</label>
+                    <input type="radio" name="Gender">Wanita
+                    <input type="radio" name="Gender">Pria<br>
+                </p>
+                <p> <label>Hobby :</label>
+                    <input type="checkbox">Membaca
+                    <input type="checkbox">Olahraga
+                    <input type="checkbox">Musik
+                </p>
+                <p> <label>Golongan Darah :</label>
+                    <select>
+                        <option>a</option>
+                        <option>b</option>
+                        <option>ab</option>
+                        <option>o</option>
+                    </select>
+                </p>
+                <P>
+                    <label>Upload Foto :</label>
+                    <input type="file">
+                </P>
+                <p>
+                    <label>Alamat :</label>
+                    <textarea type="text" name="alamat" cols="20" rows="8"></textarea>
+                </p>
+
+                <input type=submit name="submit">
+                <input type=reset name="reset">
+            </table>
+        </form>
+    </fieldset>
+</body>
+
+</html>
